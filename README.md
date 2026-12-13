@@ -40,3 +40,6 @@ Team Sync 4, Faculty of Computers and Information, TNU, December 2026.
 - Gehad Eid: searchProduct.
 - Zeyad Shalsh: displayProducts, addToCart, removeFromCart.
 - Jena Ahmed: applyDiscount, printReceipt.
+
+## Presentation
+The project slide deck is attached to the [v1.0.0 release](https://github.com/abualyazid/supermarket-billing-system/releases/tag/v1.0.0).
